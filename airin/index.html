@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Airin - XI TKJ 1</title>
+
+    <!-- Menghubungkan file HTML dengan CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-container">
+
+            <div class="brand">
+                <h1>XI TKJ 1</h1>
+            </div>
+
+            <!-- Navigasi -->
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#tentang">About Me</a></li>
+                    <li><a href="#skill">Skill</a></li>
+                    <li><a href="#pengalaman">Experience</a></li>
+                    <li><a href="#galeri">Gallery</a></li>
+                    <li><a href="#kontak">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Halaman Pembuka -->
+        <section class="welcome-section">
+            <h2>Welcome to My Portfolio</h2>
+
+            <p>
+                Selamat datang di halaman portfolio saya.
+                Di sini, Anda dapat mengetahui lebih banyak
+                tentang saya, kemampuan yang saya miliki,
+                pengalaman belajar dan praktik saya,
+                serta melihat beberapa dokumentasi kegiatan
+                dan hasil praktik saya.
+            </p>
+        </section>
+    </main>
+
+        <!-- About Me -->
+        <section id="tentang" class="about-section">
+            <h3>A. About Me</h3>
+
+            <p>
+                Halo! Perkenalkan, saya merupakan siswi kelas XI TKJ 1 Jurusan Teknik Komputer dan Jaringan.
+                Saya tertarik mempelajari dunia teknologi, khususnya dalam bidang jaringan komputer dan pembuatan website.
+                Saya senang belajar hal-hal baru dan selalu berusaha meningkatkan kemampuan saya di bidang ini.
+            </p>
+        </section>
+
+            <div class="table-container">
+                <table border="1" cellpadding="8" cellspacing="0">
+
+                    <tr>
+                        <th>Foto</th>
+                        <td>
+                            <img src="WhatsApp.jpeg"
+                            width="110" height="110"
+                            alt="Foto profil">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>Nama</th>
+                        <td>Airin Nur Fatimah</td>
+                    </tr>
+
+                    <tr>
+                        <th>Kelas</th>
+                        <td>XI TKJ 1</td>
+                    </tr>
+
+                    <tr>
+                        <th>Jurusan</th>
+                        <td>Teknik Komputer dan Jaringan</td>
+                    </tr>
+
+                    <tr>
+                        <th>Alamat</th>
+                        <td>Lingkungan Bence 01, Bendelaren, Garum, Blitar</td>
+                    </tr>
+
+                    <tr>
+                        <th>Hobi</th>
+                        <td>Mendengarkan musik dan membaca komik</td>
+                    </tr>
+
+                </table>
+            </div>
+        </section>
+
+        <!-- Skill -->
+        <section id="skill" class="skill-section">
+            <h3>B. My Skills</h3>
+
+            <p>Berikut beberapa kemampuan yang sedang saya pelajari:</p>
+
+            <ul>
+                <li>Coding sederhana.</li>
+                <li>Konfigurasi jaringan komputer.</li>
+                <li>Splicing fiber optik.</li>
+                <li>Konfigurasi Modem dan Pengaturan Wifi.</li>
+            </ul>
+        </section>
+
+        <!-- Experience -->
+        <section id="pengalaman" class="experience-section">
+            <h3>C. My Experience</h3>
+
+            <p>Beberapa pengalaman belajar dan praktik saya:</p>
+
+            <ol>
+                <li>Melakukan konfigurasi modem melalui alamat 192.168.1.1.</li>
+                <li>Melakukan praktik konfigurasi jaringan komputer.</li>
+                <li>Mempelajari penggunaan perangkat jaringan.</li>
+                <li>Melakukan praktik splicing fiber optik.</li>
+                <li>Mempelajari konfigurasi VLAN dan ACL.</li>
+            </ol>
+        </section>
+
+        <!-- Gallery -->
+        <section id="galeri" class="gallery-section">
+            <h3>D. My Gallery</h3>
+
+            <p>
+                Berikut beberapa dokumentasi kegiatan
+                dan hasil praktik saya.
+            </p>
+
+            <div class="gallery-container">
+                <img src="dokumen2.jpeg"
+                alt="Dokumentasi kegiatan 1">
+
+                <img src="dokumen3.jpeg"
+                alt="Dokumentasi kegiatan 2">
+
+                <img src="dokumen4.jpeg"
+                alt="Dokumentasi kegiatan 3">
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="kontak" class="form-section">
+            <h3>E. Contact Me</h3>
+
+            <p>
+                Silakan isi form berikut untuk
+                memperkenalkan diri.
+            </p>
+
+            <div class="form-box">
+
+                <form>
+
+                    <label for="nama">Nama:</label>
+                    <input type="text" id="nama"
+                    name="nama" placeholder="Masukkan nama">
+
+                    <br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email"
+                    name="email" placeholder="Masukkan email">
+
+                    <br><br>
+
+                    <label>Jenis Kelamin:</label>
+
+                    <input type="radio" id="laki"
+                    name="gender" value="Laki-laki">
+                    <label for="laki">Laki-laki</label>
+
+                    <input type="radio" id="perempuan"
+                    name="gender" value="Perempuan">
+                    <label for="perempuan">Perempuan</label>
+
+                    <br><br>
+
+                    <label for="ciri">Ciri Khas:</label>
+                    <input type="text" id="ciri"
+                    name="ciri" placeholder="Tuliskan ciri khas">
+
+                    <br><br>
+
+                    <label>Hal yang disukai:</label>
+
+                    <input type="checkbox" id="teknologi"
+                    name="minat" value="Teknologi">
+                    <label for="teknologi">Teknologi</label>
+
+                    <input type="checkbox" id="musik"
+                    name="minat" value="Musik">
+                    <label for="musik">Musik</label>
+
+                    <br><br>
+
+                    <label for="pesan">Pesan:</label>
+                    <br>
+
+                    <textarea id="pesan" name="pesan"
+                    rows="4" cols="45"
+                    placeholder="Tuliskan pesan kamu"></textarea>
+
+                    <br><br>
+
+                    <input type="submit" value="Kirim">
+                    <input type="reset" value="Reset">
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <hr>
+
+        <p>
+            &copy; 2026 Airin Nur Fatimah.
+            XI TKJ 1. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
